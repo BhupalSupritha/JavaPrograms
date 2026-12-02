@@ -1,29 +1,23 @@
-class Students{
-    int rollNo;
+class Student {
     String name;
-    int marks;
+    int age;
+
+    Student(String n, int a) {
+        name = n;
+        age = a;
+    }
 
     void display() {
-        System.out.println("Roll No: " + rollNo);
         System.out.println("Name: " + name);
-        System.out.println("Marks: " + marks);
-        System.out.println();
+        System.out.println("Age: " + age);
     }
 
     public static void main(String[] args) {
 
-        Students s1 = new Students();
-        Students s2 = new Students();
+        Student S1 = new Student("Rahul", 20);
+        Student S2 = new Student("Priya", 21);
 
-        s1.rollNo = 153;
-        s1.name = "Sufiyan";
-        s1.marks = 100;
-
-        s2.rollNo = 10;
-        s2.name = "Supritha";
-        s2.marks = 90;
-
-        s1.display();
-        s2.display();
+        S1.display();
+        S2.display();
     }
 }
